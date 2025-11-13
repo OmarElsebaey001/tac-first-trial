@@ -6,7 +6,7 @@
         "@playwright/mcp@latest",
         "--isolated",
         "--config",
-        "./playwright-mcp-config.json"
+        "/Users/omarelsebaey/Desktop/farapi/tacs/tac-7-instance/trees/add63823/playwright-mcp-config.json"
       ]
     }
   }
